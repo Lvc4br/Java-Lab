@@ -1,6 +1,12 @@
 # Java Lab
 
-Biblioteca web estática para consultar, editar e executar cópias dos exercícios Java de [ETEC-Desenvolvimento-de-Sistemas](https://github.com/Lvc4br/ETEC-Desenvolvimento-de-Sistemas). A aplicação principal fica na raiz do repositório.
+> Ambiente web de estudo para explorar exercícios Java, editar uma cópia do código e acompanhar o resultado da execução.
+
+<sub>HTML · CSS · JavaScript · Node.js · Vite · Vitest · Judge0 CE</sub>
+
+**Repositório de exercícios:** [ETEC-Desenvolvimento-de-Sistemas](https://github.com/Lvc4br/ETEC-Desenvolvimento-de-Sistemas)
+
+O Java Lab transforma o catálogo de exercícios em uma experiência de consulta e prática no navegador. O código original permanece preservado: as alterações feitas no editor são locais à sessão e a execução depende do serviço externo Judge0 CE. Não há contas, terminal interativo nem histórico persistente de submissões.
 
 ## Arquitetura
 
