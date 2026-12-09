@@ -1,0 +1,29 @@
+name: Propor melhoria no Java Lab
+description: Melhoria de estudo, edição, catálogo ou execução de exercícios.
+title: "[FEATURE] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [Experiência de estudo, Editor, Catálogo, Acessibilidade, Execução, Feedback de erros, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Necessidade pedagógica ou técnica
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta e critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limites do Judge0 CE e segurança de execução
+    validations:
+      required: false
