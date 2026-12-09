@@ -1,0 +1,29 @@
+name: Reportar falha no Java Lab
+description: Relate problemas no catálogo, editor, execução Java ou interface.
+title: "[BUG] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [Catálogo, Carregamento de exercícios, Editor, Judge0 CE, Execução, Console/erros, Navegação, Responsividade, Build/CI, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado e observado
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Navegador, versão e evidências
+    validations:
+      required: false
